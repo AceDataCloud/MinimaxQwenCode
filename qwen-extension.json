@@ -1,0 +1,30 @@
+{
+  "name": "minimax-h3",
+  "version": "0.1.0",
+  "displayName": "MiniMax H3",
+  "description": "Create MiniMax H3 videos through Ace Data Cloud and manage the original task.",
+  "contextFileName": "QWEN.md",
+  "mcpServers": {
+    "minimax": {
+      "command": "uvx",
+      "args": [
+        "mcp-minimax==2026.11.30.3"
+      ],
+      "env": {
+        "ACEDATACLOUD_API_TOKEN": "${ACEDATACLOUD_MINIMAX_TOKEN}"
+      },
+      "includeTools": [
+        "minimax_list_models",
+        "minimax_list_actions",
+        "minimax_list_tasks",
+        "minimax_get_task",
+        "minimax_get_tasks_batch",
+        "minimax_delete_task",
+        "minimax_generate_video_from_text",
+        "minimax_generate_video_from_images",
+        "minimax_generate_video_from_audio",
+        "minimax_generate_video"
+      ]
+    }
+  }
+}
